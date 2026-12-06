@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Saziya Alvi
+# Hi, I'm Saziya Alvi
 ### 🧰 Tech Stack
 
 **Programming & Libraries**
@@ -38,15 +38,5 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
 </p>
 
-### 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| 📊 [Customer Churn Analysis](https://github.com/saziya03/Customer-Churn-Data) | Customer retention analysis |
-| 🛒 [Blinkit Grocery Dashboard](https://github.com/saziya03/BLINKIT-GROCERY-DATA) | Sales analysis using Power BI |
-| 💰 [Financial Loan Analysis](https://github.com/saziya03/Financial-Loan-Analysis) | Loan data analysis using Excel |
-| 🔍 [UPI Fraud Detection](https://github.com/saziya03/Fraud-Detection) | Transaction fraud analysis |
-
----
 
 <h3 align="center">🌱 Learning • Building • Growing 🚀</h3>
