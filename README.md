@@ -18,13 +18,7 @@
   </a>
 </p>
 
----
 
-### 💜 About Me
-- 🎓 MCA Student at JSS Academy of Technical Education, Noida.
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 🐍 Practicing Python, SQL, Statistics and Data Visualization.
-- 🤖 Exploring NLP and Generative AI.
 
 ### 🧰 Tech Stack
 
